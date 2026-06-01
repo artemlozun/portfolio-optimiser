@@ -50,4 +50,4 @@ END            = "2024-01-01"
 ```
 
 ## 👤 Author
-[Artem Lozun] — aspiring quantitative developer
+[Artem Lozun] — aspiring quantitative developer# Public
